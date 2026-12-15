@@ -1,66 +1,98 @@
-<!doctype html>
-<html lang="en" id="top">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The product-to-cart gap | Mehrab Mashrafi</title>
-<meta name="description" content="Where should a store start looking for lost purchases? I followed almost half a million product sessions through an electronics store."><link rel="canonical" href="https://2mdipro7.github.io/projects/ecommerce-ux-funnel-audit.html">
-<meta property="og:type" content="article"><meta property="og:title" content="The product-to-cart gap | Mehrab Mashrafi">
-<meta property="og:description" content="Where should a store start looking for lost purchases? I followed almost half a million product sessions through an electronics store."><meta property="og:url" content="https://2mdipro7.github.io/projects/ecommerce-ux-funnel-audit.html">
-<meta property="og:image" content="https://2mdipro7.github.io/resources/case-studies/covers/ecommerce-ux-funnel-audit.webp"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#faf9f4"><link rel="icon" href="../resources/images/mylogo_dark.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap">
-<link rel="stylesheet" href="../style.css?v=261215">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "The product-to-cart gap", "description": "Where should a store start looking for lost purchases? I followed almost half a million product sessions through an electronics store.", "url": "https://2mdipro7.github.io/projects/ecommerce-ux-funnel-audit.html", "author": {"@type": "Person", "name": "Mehrab Mashrafi", "url": "https://2mdipro7.github.io/"}, "about": "Product & UX analytics", "dateModified": "2026-12-15"}</script>
-<script src="../js/site.js?v=261215" defer></script>
-</head>
-<body class="case">
-<a class="skip" href="#main">Skip to content</a>
-<header class="mast"><div class="wrap bar">
- <a class="mark" href="../index.html"><img width="32" height="34" alt="" src="../resources/images/mylogo_dark.svg">Mehrab Mashrafi</a>
- <nav id="nav-links" aria-label="Main"><a href="index.html">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#story">About</a><a href="../index.html#background">Background</a><a class="nav-cv" href="../resources/Mehrab_Mashrafi_CV.pdf" download>Download CV ↓</a></nav>
- <div class="actions"><a class="download" href="../resources/Mehrab_Mashrafi_CV.pdf" download>CV <span aria-hidden="true">↓</span></a><a href="https://calendly.com/2mdipro7/30min" rel="noopener" target="_blank" class="cta small">Book a call <span>↗</span></a><button type="button" class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button></div>
-</div></header>
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Find where browsing stops becoming a purchase | Mehrab Mashrafi</title><meta name="description" content="In a public electronics store dataset, most measurable loss occurred before cart intent. The audit separates that finding from checkout behaviour and proposes specific UX checks."><link rel="canonical" href="https://2mdipro7.github.io/projects/ecommerce-ux-funnel-audit.html"><meta property="og:type" content="article"><meta property="og:title" content="Find where browsing stops becoming a purchase"><meta property="og:description" content="In a public electronics store dataset, most measurable loss occurred before cart intent. The audit separates that finding from checkout behaviour and proposes specific UX checks."><meta property="og:url" content="https://2mdipro7.github.io/projects/ecommerce-ux-funnel-audit.html"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#1c3a30"><link rel="icon" href="../resources/images/mylogo_dark.svg"><link rel="stylesheet" href="../style.css?v=20261024"><link rel="stylesheet" href="../case-studies.css?v=20261106-links"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Find where browsing stops becoming a purchase","description":"In a public electronics store dataset, most measurable loss occurred before cart intent. The audit separates that finding from checkout behaviour and proposes specific UX checks.","url":"https://2mdipro7.github.io/projects/ecommerce-ux-funnel-audit.html","author":{"@type":"Person","name":"Mehrab Mashrafi","url":"https://2mdipro7.github.io/"},"about":"Product & UX analytics"}</script></head>
+<body class="case-collection-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header">
+        <div class="wrap nav-inner">
+            <a class="brand" href="../index.html" aria-label="Mehrab Mashrafi, home">
+                <img src="../resources/images/mylogo_dark.svg" alt="" width="34" height="34">
+                <span>Mehrab Mashrafi</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html#story">Story</a></li>
+                <li><a href="../index.html#services">Services</a></li>
+                <li><a href="../index.html#approach">Approach</a></li>
+                <li><a href="../index.html#work">Work</a></li>
+                <li><a href="../index.html#background">Background</a></li>
+                <li><a class="nav-cv" href="../resources/Mehrab_Mashrafi_CV.pdf" download="Mehrab_Mashrafi_CV.pdf"><i class="fas fa-file-arrow-down"></i>CV</a></li>
+                <li><a class="btn btn-primary" href="https://calendly.com/2mdipro7/30min" target="_blank" rel="noopener">Book a call</a></li>
+            </ul>
+        </div>
+    </header>
 <main id="main">
- <article class="case-article">
- <div class="wrap"><a class="back" href="index.html">← All projects</a>
- <header class="opening" id="situation"><div>
- <p class="eyebrow">Product analytics  /  Public dataset</p>
- <h1>Where shoppers leave <em>before checkout.</em></h1><p class="intro">Where should a store start looking for lost purchases? I followed almost half a million product sessions through an electronics store.</p>
- <div class="links"><a class="cta" href="#role">Explore the project <span>↓</span></a><a href="#project-resources" class="textlink">Project links ↓</a></div>
- </div><figure class="art"><div class="art-top">PRODUCT SESSIONS</div><svg viewBox="0 0 640 400" class="map" aria-hidden="true"><g transform="translate(10 -10)">
- <path d="M25 74C230 74 183 176 319 176s187 7 275 7v55c-88 0-147 7-275 7S230 346 25 346Z" fill="#52cf9d"/>
- <path d="M25 100C210 100 218 184 319 184s184 9 275 9v33c-91 0-174 9-275 9S210 320 25 320Z" fill="#b5f5cf"/>
- <path d="M25 158C170 158 205 199 319 199s169 3 275 3v16c-106 0-161 3-275 3S170 262 25 262Z" fill="#fff7ce"/>
- <path d="M25 60V360M319 160V261M594 167V252" stroke="#fff1a1" stroke-width="8" stroke-linecap="round"/>
- <g fill="white" font-family="Arial" font-size="22" font-weight="bold"><text x="16" y="39">488,360</text><text x="319" y="136" text-anchor="middle">41,270</text><text x="603" y="142" text-anchor="end">24,344</text></g>
- <g fill="#d7eae6" font-family="Arial" font-size="19"><text x="15" y="394">Product views</text><text x="319" y="295" text-anchor="middle">Cart</text><text x="605" y="287" text-anchor="end">Purchase</text></g></g></svg><figcaption>Session counts by stage · Diagram is illustrative</figcaption></figure></header></div>
-
- <section class="wrap pad method" id="role">
- <div class="method-top"><div id="chapter-02"><p class="eyebrow">My contribution</p><h2>Following <em>each session.</em></h2></div><div class="role-summary"><p>I grouped 884,964 events into 490,398 sessions, then compared how shoppers moved from a product page to a purchase in each category.</p><p class="tools">Session analysis · UX research</p></div></div>
- <ol class="journey" id="decisions"><li><span>01</span>Product view</li><li><span>02</span>Cart activity</li><li><span>03</span>Purchase</li></ol>
- <div class="method-bottom" id="chapter-03"><div><h3>Where I’d start testing</h3><p>Of 488,360 sessions with a product view, 41,270 reached a cart and 24,344 reached a purchase. I would first test how easily shoppers can compare product details.</p></div>
- <div id="outcome"><h3 id="chapter-04">8.45% of product sessions reached the cart</h3><p>The dataset has no distinct checkout event. Its records show where shoppers left. Their reasons still need research.</p></div></div>
- </section>
-
-
- <section class="wrap pad resources" id="project-resources" aria-labelledby="resources-heading">
- <div><h2 id="resources-heading">Project <em>links.</em></h2><a href="mailto:mm4mashrafi@gmail.com?subject=Project%20enquiry" class="textlink">Ask me about this project ↗</a></div><ul class="resource-buttons"><li><a href="https://github.com/2mdipro7/ecommerce-ux-funnel-audit" rel="noopener" target="_blank"><span class="resource-platform">GitHub</span><strong>Explore the audit and outputs</strong><span aria-hidden="true" class="resource-arrow">↗</span></a></li><li><a href="https://www.aibyters.com/case-studies/ecommerce-ux-funnel-audit" rel="noopener" target="_blank"><span class="resource-platform">AI Byters</span><strong>Read the UX analysis story</strong><span aria-hidden="true" class="resource-arrow">↗</span></a></li><li><a href="../resources/case-studies/ecommerce-funnel.png" rel="noopener" target="_blank"><span class="resource-platform">Chart</span><strong>Full funnel diagram</strong><span aria-hidden="true">↗</span></a></li></ul>
- </section>
- <aside class="more"><div class="wrap pad"><div class="section-heading"><h2>More <em>work.</em></h2><a class="textlink" href="index.html">All projects ↗</a></div>
- <div class="tiles"><a class="tile" href="power-bi-reporting-automation.html" data-case-category="analytics" data-keywords="client project · invento 3–4 days → about 1 day of prep for one report erpnext · power query · dax a distributor rebuilt the same sales and inventory report every month. i moved the repeated steps into a shared power bi model. power-bi-reporting-automation">
- <div class="tile-image"><img src="../resources/case-studies/covers/power-bi-reporting-automation.webp" srcset="../resources/case-studies/covers/power-bi-reporting-automation-800.webp 800w, ../resources/case-studies/covers/power-bi-reporting-automation.webp 1600w" width="800" height="533" sizes="(max-width: 760px) 100vw, 47vw" alt="" loading=lazy></div>
- <div class="tile-meta">Business intelligence<span>↗</span></div><h3>Monthly reporting in Power BI</h3><p>3–4 days → about 1 day of prep for one report</p></a><a class="tile" href="real-estate-uae.html" data-case-category="analytics" data-keywords="independent research 2 interactive tableau dashboards python · gis · tableau i turned property listings into two views of the uae market. one compares homes and locations. the other compares agents and companies. real-estate-uae">
- <div class="tile-image"><img src="../resources/case-studies/covers/real-estate-uae.webp" srcset="../resources/case-studies/covers/real-estate-uae-800.webp 800w, ../resources/case-studies/covers/real-estate-uae.webp 1600w" width="800" height="450" sizes="(max-width: 760px) 100vw, 47vw" alt="" loading=lazy></div>
- <div class="tile-meta">Geospatial analytics<span>↗</span></div><h3>UAE property explorer</h3><p>2 interactive Tableau dashboards</p></a></div></div></aside></article></main>
-<footer id="contact"><div class="wrap">
- <div class="end"><div><p class="eyebrow">Work with me</p><h2>Let’s talk <em>details.</em></h2></div><div><a href="mailto:mm4mashrafi@gmail.com" class="mail">mm4mashrafi@gmail.com ↗</a><a class="cta pale" href="https://calendly.com/2mdipro7/30min" target="_blank" rel="noopener">Book a 30-minute call <span>↗</span></a></div></div>
- <div class="bottom"><span>© 2026 Mehrab Mashrafi</span><ul class="socials">
-<li><a aria-label="LinkedIn" href="https://www.linkedin.com/in/2mdipro7" rel="noopener" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
-<li><a aria-label="GitHub" href="https://github.com/2mdipro7" rel="noopener" target="_blank"><i class="fab fa-github"></i></a></li>
-<li><a aria-label="Twitter" href="https://twitter.com/dipro7mufc" rel="noopener" target="_blank"><i class="fab fa-twitter"></i></a></li>
-<li><a aria-label="WhatsApp" href="https://wa.me/+8801646302935" rel="noopener" target="_blank"><i class="fab fa-whatsapp"></i></a></li>
-<li><a aria-label="Email" href="mailto:mm4mashrafi@gmail.com"><i class="fas fa-envelope"></i></a></li>
-</ul><a href="#top">Back to top ↑</a></div>
- </div></footer>
-</body></html>
+<article class="study-shell">
+<a class="study-back" href="index.html">← All case studies</a>
+<header class="study-heading"><p class="study-kicker">Product &amp; UX analytics · Public dataset analysis</p><h1>Find where browsing stops becoming a purchase</h1><p class="study-lead">The largest measurable loss in this public electronics store dataset happened before shoppers added to cart. I analysed the event journey to separate that finding from checkout assumptions and give a product team specific questions to investigate.</p></header>
+<figure class="case-cover">
+<img srcset="../resources/case-studies/covers/ecommerce-ux-funnel-audit-800.webp 800w, ../resources/case-studies/covers/ecommerce-ux-funnel-audit.webp 1600w" sizes="(max-width:720px) calc(100vw - 40px), 1152px" src="../resources/case-studies/covers/ecommerce-ux-funnel-audit.webp" alt="Ecommerce analysis, connecting product detail views, cart intent and purchases." width="1200" height="800" fetchpriority="high">
+</figure>
+<dl class="study-facts case-role">
+<div><dt>My role</dt><dd>Analyst, session preparation and funnel interpretation</dd></div>
+<div><dt>Work</dt><dd>Event cleaning, session analysis, segment comparisons and propensity modelling</dd></div>
+<div><dt>Project context</dt><dd>Historical public dataset analysis, no client store changes</dd></div>
+</dl>
+<nav class="project-shortcuts" aria-label="Project shortcuts"><a href="https://github.com/2mdipro7/ecommerce-ux-funnel-audit" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a><a href="#project-resources">Project links <span aria-hidden="true">↗</span></a></nav>
+<section class="story-chapter study-reading" id="situation">
+<p class="story-label">01 / Question</p>
+<h2>Where does browsing stop becoming intent?</h2>
+<p>A low purchase rate can tempt a team to start with checkout. I examined a historical electronics store clickstream to find which stage actually lost the most sessions before choosing a UX review priority.</p>
+<p>The dataset records views, cart events and purchases. Those events provide a useful journey, but they do not record the reason a person leaves or a separate checkout step.</p>
+</section>
+<section class="story-chapter study-reading" id="role">
+<p class="story-label">02 / My work</p>
+<h2>Define a funnel the events can support.</h2>
+<p>I cleaned 884,964 events and grouped them into 490,398 sessions. I then compared journeys by category, product and behavioural segment, keeping the stage definitions consistent across those views.</p>
+<p>Cart behaviour was the measurable intent stage. The generic preparation pipeline reused a cart flag as a checkout intent proxy, so I separated that technical label from the interpretation: no distinct checkout event was available.</p>
+<p>This decision prevented a cart to purchase gap from being presented as a diagnosis of a particular checkout screen.</p>
+</section>
+<figure class="process-map study-workflow">
+<h2>Three observed stages, two different conversions</h2>
+<ol><li><span>PRODUCT DETAIL</span><p><strong>488,360 sessions</strong><br>Sessions reaching a product view</p></li><li><span>8.45% REACHED CART</span><p><strong>41,270 sessions</strong><br>Observed cart intent</p></li><li><span>58.99% REACHED PURCHASE</span><p><strong>24,344 sessions</strong><br>Purchase after cart intent</p></li></ol>
+<figcaption>Percentages use the preceding stage as their denominator. There is no separate checkout event in the source.</figcaption>
+</figure>
+<section class="story-chapter study-reading" id="decisions">
+<p class="story-label">03 / Finding</p>
+<h2>Investigate the move from product detail to cart.</h2>
+<p>Of 488,360 sessions reaching product detail, 41,270 reached cart and 24,344 reached purchase. Product detail to cart conversion was 8.45%; among cart sessions, 58.99% reached purchase.</p>
+<p>The largest measured loss was before cart. I used category comparisons to identify where product information, comparison and navigation deserved closer review. A propensity model also explored high intent non buyers as a queue for investigation.</p>
+<p>The model and segment patterns are ways to prioritise questions. They do not identify an individual’s motive or show that a proposed interface change will increase purchases.</p>
+</section>
+<figure class="study-figure"><a href="../resources/case-studies/ecommerce-funnel.png" target="_blank" rel="noopener"><img src="../resources/case-studies/ecommerce-funnel.png" alt="Observed session counts: 488,360 reached product detail, 41,270 added to cart and 24,344 purchased." width="1200" height="675"></a><figcaption>Observed stage counts from the public electronics store dataset. The source records views, cart events and purchases. No separate checkout event is available. Product detail to cart conversion is 8.45%; cart to purchase is 58.99%. Counts indicate sessions reaching a stage, not proof that a UX change caused a purchase. <a href="../resources/case-studies/ecommerce-funnel.png" target="_blank" rel="noopener">Open full image</a></figcaption></figure>
+<section class="story-chapter study-reading" id="outcome">
+<p class="story-label">04 / Next decision</p>
+<h2>Turn the pattern into a testable UX question.</h2>
+<p>The result was a clearer starting point for product investigation: inspect the information and choices people encounter before adding an item, rather than assume checkout was the main bottleneck.</p>
+<p>A useful next check is whether important product information is missing or difficult to compare. Another is whether records in an unknown category reflect a taxonomy problem. Observation and a controlled change would be needed to evaluate either explanation.</p>
+<p>This work analysed a public historical dataset. It did not redesign a live client store or deliver a measured conversion lift.</p>
+</section>
+<section class="evidence-panel study-proof" aria-label="Analysed sample">
+<div><h2>Cleaned events</h2><p class="study-value">884,964</p><p>Public historical electronics store events.</p></div>
+<div><h2>Analysed sessions</h2><p class="study-value">490,398</p><p>Sessions aggregated from the cleaned events.</p></div>
+</section>
+<p class="study-note">Stage counts are subsets of the analysed sessions. They describe observed behaviour, not an effect caused by a UX change.</p>
+<section class="project-resources study-reading" id="project-resources" aria-labelledby="resources-heading"><p class="story-label">Explore the implementation</p><h2 id="resources-heading">Open the work</h2><ul class="resource-buttons"><li><a href="https://github.com/2mdipro7/ecommerce-ux-funnel-audit" target="_blank" rel="noopener"><span class="resource-platform">GitHub</span><strong>Explore the audit and outputs</strong><span class="resource-arrow" aria-hidden="true">↗</span></a></li><li><a href="https://www.aibyters.com/case-studies/ecommerce-ux-funnel-audit" target="_blank" rel="noopener"><span class="resource-platform">AI Byters</span><strong>Read the UX analysis story</strong><span class="resource-arrow" aria-hidden="true">↗</span></a></li></ul></section>
+<section class="study-contact">
+<h2>Which funnel stage deserves your attention first?</h2>
+<p>Bring your event definitions and the product decision you need to make. We can separate an observed loss from an explanation to test.</p>
+<a class="btn btn-light" href="https://calendly.com/2mdipro7/30min" target="_blank" rel="noopener">Discuss a funnel analysis ↗</a>
+<a class="study-email" href="mailto:mm4mashrafi@gmail.com?subject=Project%20enquiry">Email me</a>
+</section>
+<nav aria-label="Related case studies" class="study-related"><h2>Related work</h2><a href="power-bi-reporting-automation.html">A reporting workflow built to repeat →</a><a href="real-estate-uae.html">Compare UAE property listings by place and price →</a></nav>
+<p class="study-note">Project experience by Mehrab Mashrafi. Updated <time datetime="2026-11-05">5 November 2026</time>.</p>
+</article>
+</main>
+<footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div>
+                <div>&copy; 2026 Mehrab Mashrafi · Business Operations &amp; Program Manager</div>
+                <div id="clock" aria-live="off"></div>
+            </div>
+            <ul class="socials">
+                <li><a href="https://www.linkedin.com/in/2mdipro7" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></li>
+                <li><a href="https://github.com/2mdipro7" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
+                <li><a href="https://twitter.com/dipro7mufc" target="_blank" rel="noopener" aria-label="Twitter">Twitter</a></li>
+                <li><a href="https://wa.me/+8801646302935" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></li>
+                <li><a href="mailto:mm4mashrafi@gmail.com" aria-label="Email">Email</a></li>
+            </ul>
+        </div>
+    </footer><script src="../js/site.js?v=20261004b"></script></body></html>
