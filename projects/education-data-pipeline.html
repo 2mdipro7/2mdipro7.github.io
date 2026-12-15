@@ -1,98 +1,60 @@
-<!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Show which education records a dashboard can trust | Mehrab Mashrafi</title><meta name="description" content="Using a fictional education programme, this demonstration makes rejected records, repeat loads and quality checks visible before data reaches a dashboard."><link rel="canonical" href="https://2mdipro7.github.io/projects/education-data-pipeline.html"><meta property="og:type" content="article"><meta property="og:title" content="Show which education records a dashboard can trust"><meta property="og:description" content="Using a fictional education programme, this demonstration makes rejected records, repeat loads and quality checks visible before data reaches a dashboard."><meta property="og:url" content="https://2mdipro7.github.io/projects/education-data-pipeline.html"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#1c3a30"><link rel="icon" href="../resources/images/mylogo_dark.svg"><link rel="stylesheet" href="../style.css?v=20261024"><link rel="stylesheet" href="../case-studies.css?v=20261106-links"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Show which education records a dashboard can trust","description":"Using a fictional education programme, this demonstration makes rejected records, repeat loads and quality checks visible before data reaches a dashboard.","url":"https://2mdipro7.github.io/projects/education-data-pipeline.html","author":{"@type":"Person","name":"Mehrab Mashrafi","url":"https://2mdipro7.github.io/"},"about":"Data engineering"}</script></head>
-<body class="case-collection-page"><a class="skip-link" href="#main">Skip to content</a><header class="site-header">
-        <div class="wrap nav-inner">
-            <a class="brand" href="../index.html" aria-label="Mehrab Mashrafi, home">
-                <img src="../resources/images/mylogo_dark.svg" alt="" width="34" height="34">
-                <span>Mehrab Mashrafi</span>
-            </a>
-            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><i class="fas fa-bars"></i></button>
-            <ul class="nav-links" id="nav-links">
-                <li><a href="../index.html#story">Story</a></li>
-                <li><a href="../index.html#services">Services</a></li>
-                <li><a href="../index.html#approach">Approach</a></li>
-                <li><a href="../index.html#work">Work</a></li>
-                <li><a href="../index.html#background">Background</a></li>
-                <li><a class="nav-cv" href="../resources/Mehrab_Mashrafi_CV.pdf" download="Mehrab_Mashrafi_CV.pdf"><i class="fas fa-file-arrow-down"></i>CV</a></li>
-                <li><a class="btn btn-primary" href="https://calendly.com/2mdipro7/30min" target="_blank" rel="noopener">Book a call</a></li>
-            </ul>
-        </div>
-    </header>
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Education data checks | Mehrab Mashrafi</title>
+<meta name="description" content="I built a pipeline for a fictional education programme in Tanzania. Operators can see exactly which records passed validation and which need attention."><link rel="canonical" href="https://2mdipro7.github.io/projects/education-data-pipeline.html">
+<meta property="og:type" content="article"><meta property="og:title" content="Education data checks | Mehrab Mashrafi">
+<meta property="og:description" content="I built a pipeline for a fictional education programme in Tanzania. Operators can see exactly which records passed validation and which need attention."><meta property="og:url" content="https://2mdipro7.github.io/projects/education-data-pipeline.html">
+<meta property="og:image" content="https://2mdipro7.github.io/resources/case-studies/covers/education-data-pipeline.webp"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf9f4"><link rel="icon" href="../resources/images/mylogo_dark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="../style.css?v=261215">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Education data checks", "description": "I built a pipeline for a fictional education programme in Tanzania. Operators can see exactly which records passed validation and which need attention.", "url": "https://2mdipro7.github.io/projects/education-data-pipeline.html", "author": {"@type": "Person", "name": "Mehrab Mashrafi", "url": "https://2mdipro7.github.io/"}, "about": "Data engineering", "dateModified": "2026-12-15"}</script>
+<script src="../js/site.js?v=261215" defer></script>
+</head>
+<body class="case">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar">
+ <a class="mark" href="../index.html"><img width="32" height="34" alt="" src="../resources/images/mylogo_dark.svg">Mehrab Mashrafi</a>
+ <nav id="nav-links" aria-label="Main"><a href="index.html">Projects</a><a href="../index.html#services">Services</a><a href="../index.html#story">About</a><a href="../index.html#background">Background</a><a class="nav-cv" href="../resources/Mehrab_Mashrafi_CV.pdf" download>Download CV ↓</a></nav>
+ <div class="actions"><a class="download" href="../resources/Mehrab_Mashrafi_CV.pdf" download>CV <span aria-hidden="true">↓</span></a><a href="https://calendly.com/2mdipro7/30min" rel="noopener" target="_blank" class="cta small">Book a call <span>↗</span></a><button type="button" class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span></button></div>
+</div></header>
 <main id="main">
-<article class="study-shell">
-<a class="study-back" href="index.html">← All case studies</a>
-<header class="study-heading"><p class="study-kicker">Data engineering · Synthetic data demonstration</p><h1>Show which education records a dashboard can trust</h1><p class="study-lead">A missing dashboard number can mean missing records, not poor programme performance. I built a synthetic education data pipeline that makes rejected records, repeat loads and output checks visible before anyone reads the dashboard.</p></header>
-<figure class="case-cover">
-<img srcset="../resources/case-studies/covers/education-data-pipeline-800.webp 800w, ../resources/case-studies/covers/education-data-pipeline.webp 1600w" sizes="(max-width:720px) calc(100vw - 40px), 1152px" src="../resources/case-studies/covers/education-data-pipeline.webp" alt="Synthetic education pipeline, separating accepted records from quarantine before analytical reporting." width="1200" height="800" fetchpriority="high">
-</figure>
-<dl class="study-facts case-role">
-<div><dt>My role</dt><dd>Pipeline designer and implementer</dd></div>
-<div><dt>Work</dt><dd>Python, MongoDB, validation, analytical marts and Streamlit</dd></div>
-<div><dt>Project context</dt><dd>Synthetic demonstration, fictional Tanzania education programme</dd></div>
-</dl>
-<nav class="project-shortcuts" aria-label="Project shortcuts"><a href="https://tanzania-education-pipeline-vmpnvhngvqdisvuz3kcc9d.streamlit.app/" target="_blank" rel="noopener">Explore the demonstration dashboard <span aria-hidden="true">↗</span></a><a href="https://github.com/2mdipro7/tanzania-education-pipeline" target="_blank" rel="noopener">View on GitHub <span aria-hidden="true">↗</span></a><a href="#project-resources">Project links <span aria-hidden="true">↗</span></a></nav>
-<section class="story-chapter study-reading" id="situation">
-<p class="story-label">01 / Situation</p>
-<h2>Show what happened to the records.</h2>
-<p>For this demonstration, I used a fictional education programme to represent late, incomplete and inconsistent reporting. The operational question was whether a manager could distinguish a programme result from a problem in the data feeding it.</p>
-<p>I made the ingestion run itself visible. Accepted records, rejected records, updates and checks needed to be inspectable before the dashboard could be treated as complete.</p>
-</section>
-<section class="story-chapter study-reading" id="role">
-<p class="story-label">02 / My work</p>
-<h2>Build the controls before the presentation.</h2>
-<p>I built the Python and MongoDB ingestion pipeline, validation path and analytical marts, then connected them to a Streamlit dashboard. The demonstration run processed 12,246 synthetic records across 14 entity types.</p>
-<p>Invalid records went to quarantine with the issue and batch context. That preserved the reason for rejection instead of silently removing a row from the reporting sample.</p>
-<p>I added output contracts to check the shape and integrity of the analytical marts. The 58 contract checks describe those outputs, not the success of the fictional programme.</p>
-</section>
-<figure class="process-map study-workflow">
-<h2>Validation has two visible destinations</h2>
-<ol><li><span>01</span><p><strong>Synthetic batch</strong><br>Hash records and identify changes</p></li><li><span>02</span><p><strong>Validation</strong><br>Check the incoming records</p></li><li><span>03A</span><p><strong>Accepted records</strong><br>Build and check analytical marts</p></li><li><span>03B</span><p><strong>Quarantined records</strong><br>Keep the issue and batch context</p></li></ol>
-<figcaption>Accepted data and rejected data remain distinguishable. Run status and contract results are visible in the dashboard.</figcaption>
-</figure>
-<section class="story-chapter study-reading" id="decisions">
-<p class="story-label">03 / Decisions</p>
-<h2>A rerun should recognise work already done.</h2>
-<p>Record hashes distinguished unchanged records from updates and new inserts. That allowed the same batch to be loaded again without duplicating every source row.</p>
-<p>The dashboard exposed run status, change counts, quality issues and contract results. An operator could inspect the run before relying on its charts, and see whether a change came from new information or a processing problem.</p>
-<p>This separation was the central design choice: ingestion, validation and analytical reporting had different responsibilities, while keeping enough run context to trace their connection.</p>
-</section>
+ <article class="case-article">
+ <div class="wrap"><a class="back" href="index.html">← All projects</a>
+ <header class="opening" id="situation"><div>
+ <p class="eyebrow">Data engineering  /  Synthetic demonstration</p>
+ <h1>Which records can a <em>dashboard trust?</em></h1><p class="intro">I built a pipeline for a fictional education programme in Tanzania. Operators can see exactly which records passed validation and which need attention.</p>
+ <div class="links"><a class="cta" href="#role">Explore the project <span>↓</span></a><a href="#project-resources" class="textlink">Project links ↓</a></div>
+ </div><figure class="cover"><img src="../resources/case-studies/covers/education-data-pipeline.webp" srcset="../resources/case-studies/covers/education-data-pipeline-800.webp 800w, ../resources/case-studies/covers/education-data-pipeline.webp 1600w" width="800" height="533" sizes="(max-width: 760px) 100vw, 47vw" alt="" fetchpriority=high></figure></header></div>
 
-<section class="story-chapter study-reading" id="outcome">
-<p class="story-label">04 / Outcome</p>
-<h2>A demonstration people can inspect and rerun.</h2>
-<p>The completed build demonstrates repeat safe ingestion, a visible quarantine path and checked analytical outputs. It gives an operator a way to ask why a number changed before interpreting the number itself.</p>
-<p>The Tanzania education programme and its records are fictional. This is an engineering demonstration, not an NGO deployment or a measured improvement in school or student outcomes.</p>
-<p>For a live programme, the next work would be to agree the real source contracts, operational ownership and correction process with the people supplying and using the records.</p>
-</section>
-<section class="evidence-panel study-proof" aria-label="Demonstration scope">
-<div><h2>Synthetic input</h2><p class="study-value">12,246</p><p>Records across 14 entity types.</p></div>
-<div><h2>Output contracts</h2><p class="study-value">58 checks</p><p>Shape and integrity checks on analytical marts.</p></div>
-</section>
-<p class="study-note">Fictional programme data, not records collected from real schools or children.</p>
-<section class="project-resources study-reading" id="project-resources" aria-labelledby="resources-heading"><p class="story-label">Explore the implementation</p><h2 id="resources-heading">Open the work</h2><ul class="resource-buttons"><li><a href="https://github.com/2mdipro7/tanzania-education-pipeline" target="_blank" rel="noopener"><span class="resource-platform">GitHub</span><strong>Pipeline source and contracts</strong><span class="resource-arrow" aria-hidden="true">↗</span></a></li><li><a href="https://tanzania-education-pipeline-vmpnvhngvqdisvuz3kcc9d.streamlit.app/" target="_blank" rel="noopener"><span class="resource-platform">Streamlit</span><strong>Explore the demonstration dashboard</strong><span class="resource-arrow" aria-hidden="true">↗</span></a></li><li><a href="https://www.aibyters.com/case-studies/education-data-pipeline" target="_blank" rel="noopener"><span class="resource-platform">AI Byters</span><strong>Read the pipeline project story</strong><span class="resource-arrow" aria-hidden="true">↗</span></a></li></ul></section>
-<section class="study-contact">
-<h2>Can your team explain a missing number?</h2>
-<p>Start with a source batch, the checks it needs and who should resolve a rejected record.</p>
-<a class="btn btn-light" href="https://calendly.com/2mdipro7/30min" target="_blank" rel="noopener">Discuss data quality controls ↗</a>
-<a class="study-email" href="mailto:mm4mashrafi@gmail.com?subject=Project%20enquiry">Email me</a>
-</section>
-<nav aria-label="Related case studies" class="study-related"><h2>Related work</h2><a href="power-bi-reporting-automation.html">A reporting workflow built to repeat →</a><a href="real-estate-uae.html">Compare UAE property listings by place and price →</a></nav>
-<p class="study-note">Project experience by Mehrab Mashrafi. Updated <time datetime="2026-11-05">5 November 2026</time>.</p>
-</article>
-</main>
-<footer class="site-footer">
-        <div class="wrap footer-inner">
-            <div>
-                <div>&copy; 2026 Mehrab Mashrafi · Business Operations &amp; Program Manager</div>
-                <div id="clock" aria-live="off"></div>
-            </div>
-            <ul class="socials">
-                <li><a href="https://www.linkedin.com/in/2mdipro7" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a></li>
-                <li><a href="https://github.com/2mdipro7" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a></li>
-                <li><a href="https://twitter.com/dipro7mufc" target="_blank" rel="noopener" aria-label="Twitter">Twitter</a></li>
-                <li><a href="https://wa.me/+8801646302935" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a></li>
-                <li><a href="mailto:mm4mashrafi@gmail.com" aria-label="Email">Email</a></li>
-            </ul>
-        </div>
-    </footer><script src="../js/site.js?v=20261004b"></script></body></html>
+ <section class="wrap pad method" id="role">
+ <div class="method-top"><div id="chapter-02"><p class="eyebrow">My contribution</p><h2>Catching errors <em>at import.</em></h2></div><div class="role-summary"><p>I designed the import, organised 14 types of records and built a dashboard for reviewing each run.</p><p class="tools">Python · MongoDB · Streamlit</p></div></div>
+ <ol class="journey" id="decisions"><li><span>01</span>Import a batch</li><li><span>02</span>Validate records</li><li><span>03</span>Separate exceptions</li><li><span>04</span>Check the output</li></ol>
+ <div class="method-bottom" id="chapter-03"><div><h3>Handling repeat uploads</h3><p>The pipeline recognises unchanged records on repeat imports. Rows with errors keep their batch details so someone can trace the issue back to its source.</p></div>
+ <div id="outcome"><h3 id="chapter-04">12,246 synthetic input records</h3><p>The 58 checks test the analytical tables. All records are synthetic and describe a fictional programme.</p></div></div>
+ </section>
+
+
+ <section class="wrap pad resources" id="project-resources" aria-labelledby="resources-heading">
+ <div><h2 id="resources-heading">Project <em>links.</em></h2><a href="mailto:mm4mashrafi@gmail.com?subject=Project%20enquiry" class="textlink">Ask me about this project ↗</a></div><ul class="resource-buttons"><li><a href="https://github.com/2mdipro7/tanzania-education-pipeline" rel="noopener" target="_blank"><span class="resource-platform">GitHub</span><strong>Pipeline source and contracts</strong><span aria-hidden="true" class="resource-arrow">↗</span></a></li><li><a href="https://tanzania-education-pipeline-vmpnvhngvqdisvuz3kcc9d.streamlit.app/" rel="noopener" target="_blank"><span class="resource-platform">Streamlit</span><strong>Explore the demonstration dashboard</strong><span aria-hidden="true" class="resource-arrow">↗</span></a></li><li><a href="https://www.aibyters.com/case-studies/education-data-pipeline" rel="noopener" target="_blank"><span class="resource-platform">AI Byters</span><strong>Read the pipeline project story</strong><span aria-hidden="true" class="resource-arrow">↗</span></a></li></ul>
+ </section>
+ <aside class="more"><div class="wrap pad"><div class="section-heading"><h2>More <em>work.</em></h2><a class="textlink" href="index.html">All projects ↗</a></div>
+ <div class="tiles"><a class="tile" href="power-bi-reporting-automation.html" data-case-category="analytics" data-keywords="client project · invento 3–4 days → about 1 day of prep for one report erpnext · power query · dax a distributor rebuilt the same sales and inventory report every month. i moved the repeated steps into a shared power bi model. power-bi-reporting-automation">
+ <div class="tile-image"><img src="../resources/case-studies/covers/power-bi-reporting-automation.webp" srcset="../resources/case-studies/covers/power-bi-reporting-automation-800.webp 800w, ../resources/case-studies/covers/power-bi-reporting-automation.webp 1600w" width="800" height="533" sizes="(max-width: 760px) 100vw, 47vw" alt="" loading=lazy></div>
+ <div class="tile-meta">Business intelligence<span>↗</span></div><h3>Monthly reporting in Power BI</h3><p>3–4 days → about 1 day of prep for one report</p></a><a class="tile" href="real-estate-uae.html" data-case-category="analytics" data-keywords="independent research 2 interactive tableau dashboards python · gis · tableau i turned property listings into two views of the uae market. one compares homes and locations. the other compares agents and companies. real-estate-uae">
+ <div class="tile-image"><img src="../resources/case-studies/covers/real-estate-uae.webp" srcset="../resources/case-studies/covers/real-estate-uae-800.webp 800w, ../resources/case-studies/covers/real-estate-uae.webp 1600w" width="800" height="450" sizes="(max-width: 760px) 100vw, 47vw" alt="" loading=lazy></div>
+ <div class="tile-meta">Geospatial analytics<span>↗</span></div><h3>UAE property explorer</h3><p>2 interactive Tableau dashboards</p></a></div></div></aside></article></main>
+<footer id="contact"><div class="wrap">
+ <div class="end"><div><p class="eyebrow">Work with me</p><h2>Let’s talk <em>details.</em></h2></div><div><a href="mailto:mm4mashrafi@gmail.com" class="mail">mm4mashrafi@gmail.com ↗</a><a class="cta pale" href="https://calendly.com/2mdipro7/30min" target="_blank" rel="noopener">Book a 30-minute call <span>↗</span></a></div></div>
+ <div class="bottom"><span>© 2026 Mehrab Mashrafi</span><ul class="socials">
+<li><a aria-label="LinkedIn" href="https://www.linkedin.com/in/2mdipro7" rel="noopener" target="_blank"><i class="fab fa-linkedin-in"></i></a></li>
+<li><a aria-label="GitHub" href="https://github.com/2mdipro7" rel="noopener" target="_blank"><i class="fab fa-github"></i></a></li>
+<li><a aria-label="Twitter" href="https://twitter.com/dipro7mufc" rel="noopener" target="_blank"><i class="fab fa-twitter"></i></a></li>
+<li><a aria-label="WhatsApp" href="https://wa.me/+8801646302935" rel="noopener" target="_blank"><i class="fab fa-whatsapp"></i></a></li>
+<li><a aria-label="Email" href="mailto:mm4mashrafi@gmail.com"><i class="fas fa-envelope"></i></a></li>
+</ul><a href="#top">Back to top ↑</a></div>
+ </div></footer>
+</body></html>
