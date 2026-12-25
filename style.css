@@ -4329,3 +4329,158 @@ a, button {
 .stat b {
     font-variant-numeric: tabular-nums;
 }
+
+
+/* ---------- Testimonials (clients and teammates) ---------- */
+.testimonials {
+    padding-top: 72px;
+}
+
+.t-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.t-card {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+}
+
+.t-card blockquote {
+    margin: 14px 0 22px;
+    padding: 0;
+}
+
+.t-card blockquote p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+.t-lead {
+    grid-column: 1 / -1;
+    padding: 36px 40px;
+    border-left: 4px solid var(--brand-bright);
+}
+
+.t-lead blockquote p {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 2.1vw, 1.5rem);
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 62ch;
+}
+
+.t-tag {
+    align-self: flex-start;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.t-client {
+    background: var(--ok-bg);
+    color: var(--brand-deep);
+}
+
+.t-teammate {
+    background: #e8effc;
+    color: #1f4fa3;
+}
+
+.t-card figcaption {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: auto;
+}
+
+.t-card figcaption img,
+.t-initials {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.t-initials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-2);
+    color: var(--brand-deep);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.t-who {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.35;
+    min-width: 0;
+}
+
+.t-who b {
+    color: var(--ink);
+}
+
+.t-who span {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.t-link {
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line);
+    color: var(--ink-2);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.t-link:hover {
+    background: var(--brand-deep);
+    border-color: var(--brand-deep);
+    color: #fff;
+}
+
+.hero-intro .eyebrow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+
+.eyebrow-sep {
+    display: none;
+}
+
+.t-card figcaption {
+    text-align: left;
+    font-size: inherit;
+    color: inherit;
+}
+
+@media (max-width: 880px) {
+    .t-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .t-lead {
+        padding: 26px 22px;
+    }
+
+}
