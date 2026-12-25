@@ -6,14 +6,26 @@
     var toggle = document.querySelector('.nav-toggle');
     var links = document.getElementById('nav-links');
     if (toggle && links) {
-        toggle.addEventListener('click', function () {
-            var open = links.classList.toggle('is-open');
+        // Case pages don't load Font Awesome, so they use text glyphs instead
+        var useIcons = !!toggle.querySelector('i');
+        function setMenu(open) {
+            links.classList.toggle('is-open', open);
             toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-            toggle.innerHTML = open ? '<i class="fas fa-xmark"></i>' : '<i class="fas fa-bars"></i>';
+            toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            toggle.innerHTML = useIcons
+                ? (open ? '<i class="fas fa-xmark" aria-hidden="true"></i>' : '<i class="fas fa-bars" aria-hidden="true"></i>')
+                : '<span aria-hidden="true">' + (open ? '✕' : '☰') + '</span>';
+        }
+        toggle.addEventListener('click', function () {
+            setMenu(!links.classList.contains('is-open'));
         });
         links.addEventListener('click', function (e) {
-            if (e.target.closest('a') && links.classList.contains('is-open')) {
-                toggle.click();
+            if (e.target.closest('a') && links.classList.contains('is-open')) setMenu(false);
+        });
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && links.classList.contains('is-open')) {
+                setMenu(false);
+                toggle.focus();
             }
         });
     }
@@ -90,8 +102,11 @@
         var spy = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
                 if (!entry.isIntersecting) return;
-                navLinks.forEach(function (a) { a.classList.remove('is-active'); });
-                if (navMap[entry.target.id]) navMap[entry.target.id].classList.add('is-active');
+                navLinks.forEach(function (a) { a.classList.remove('is-active'); a.removeAttribute('aria-current'); });
+                if (navMap[entry.target.id]) {
+                    navMap[entry.target.id].classList.add('is-active');
+                    navMap[entry.target.id].setAttribute('aria-current', 'true');
+                }
             });
         }, { rootMargin: '-45% 0px -50% 0px' });
         document.querySelectorAll('main section[id]').forEach(function (sec) { spy.observe(sec); });
